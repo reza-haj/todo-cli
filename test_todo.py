@@ -15,7 +15,7 @@ def test_duplicate_task():
     assert result == False
     assert todo.tasks["پایتون"].description == "توضیحات اولیه"
     
-def test_romeved_task():
+def test_removed_task():
     todo = ToDoList()
     todo.add_task("پایتون", "توضیحات اولیه", "زیاد")
     result = todo.remove_task('پایتون')
