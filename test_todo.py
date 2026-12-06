@@ -42,3 +42,5 @@ def test_save_and_read(tmp_path):
     new_todo.open_file(file_path)
     task = new_todo.tasks['پایتون']
     assert task.done == True
+    assert task.description == "توضیحات اولیه"
+    assert task.priority == "زیاد"
